@@ -1,0 +1,65 @@
+{
+  "task": "face",
+  "backend": "cpu",
+  "precision": "fp32",
+  "pipeline": "serial",
+  "run": "1",
+  "source_sha256": "14fd6e77abb32636f7f07e1b7e26081acdc036e381e01995264846e666fc2c56",
+  "model_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "engine_sha256": null,
+  "frames": 600,
+  "warmup": 30,
+  "cpu_threads": 4,
+  "elapsed_s": 21.09201,
+  "fps": 28.4468,
+  "process_cpu_pct_one_core_scale": 370.61,
+  "online_cpu_count": 6,
+  "tegrastats_interval_ms": 200,
+  "hardware": {
+    "samples": 102,
+    "cpu_pct_mean": 63.614,
+    "cpu_pct_peak": 69.33333333333333,
+    "cpu_pct_samples": 102,
+    "gpu_pct_mean": 0.569,
+    "gpu_pct_peak": 25,
+    "gpu_pct_samples": 102,
+    "ram_mb_mean": 4878.922,
+    "ram_mb_peak": 4882,
+    "ram_mb_samples": 102,
+    "gpu_temp_c_mean": 47.059,
+    "gpu_temp_c_peak": 47.937,
+    "gpu_temp_c_samples": 102
+  },
+  "stages": {
+    "capture_ms": {
+      "mean": 1.3761,
+      "p50": 1.3602,
+      "p95": 1.4217
+    },
+    "preprocess_ms": {
+      "mean": 6.5838,
+      "p50": 6.556,
+      "p95": 6.6879
+    },
+    "queue_wait_ms": {
+      "mean": 0.0138,
+      "p50": 0.0133,
+      "p95": 0.0154
+    },
+    "inference_ms": {
+      "mean": 25.6068,
+      "p50": 25.5205,
+      "p95": 26.1573
+    },
+    "postprocess_render_ms": {
+      "mean": 1.562,
+      "p50": 1.5654,
+      "p95": 1.6434
+    },
+    "end_to_end_ms": {
+      "mean": 35.1425,
+      "p50": 35.0283,
+      "p95": 35.7042
+    }
+  }
+}

@@ -29,11 +29,11 @@ class GPU:
         self.stream = C.c_void_p()
         self.cu = None
         try:
-            lib = ctypes.util.find_library('cudart') or 'libcudart.so.12'
+            lib = ctypes.util.find_library('cudart') or 'libcudart.so.13'
             try:
                 self.cu = C.CDLL(lib)
             except OSError:
-                self.cu = C.CDLL('/usr/local/cuda/lib64/libcudart.so.12')
+                self.cu = C.CDLL('/usr/local/cuda-13.2/lib64/libcudart.so.13')
             signatures = {
                 'cudaSetDevice': [C.c_int], 'cudaMalloc': [C.POINTER(C.c_void_p), C.c_size_t],
                 'cudaFree': [C.c_void_p], 'cudaStreamCreate': [C.POINTER(C.c_void_p)],

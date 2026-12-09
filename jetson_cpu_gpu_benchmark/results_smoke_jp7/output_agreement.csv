@@ -1,0 +1,13 @@
+task,pipeline,run,gpu_precision,tensor,mean_abs_error,max_abs_error,allclose_diagnostic
+face,serial,1,fp32,cls_8,2.1168962121009827e-08,1.1920928955078125e-07,True
+face,serial,1,fp32,cls_16,1.6745179891586304e-08,5.960464477539063e-08,True
+face,serial,1,fp32,cls_32,2.123415470123291e-08,1.1920928955078125e-07,True
+face,serial,1,fp32,obj_8,3.878923940282097e-08,1.357174710392428e-07,True
+face,serial,1,fp32,obj_16,3.4492913624610544e-08,1.3553653843700886e-07,True
+face,serial,1,fp32,obj_32,3.187820070693625e-08,1.4099828149483074e-07,True
+face,serial,1,fp32,bbox_8,0.0,0.0,True
+face,serial,1,fp32,bbox_16,0.0,0.0,True
+face,serial,1,fp32,bbox_32,3.64985316991806e-08,2.384185791015625e-07,True
+face,serial,1,fp32,kps_8,0.0,0.0,True
+face,serial,1,fp32,kps_16,0.0,0.0,True
+face,serial,1,fp32,kps_32,6.905943155288696e-08,9.5367431640625e-07,True
