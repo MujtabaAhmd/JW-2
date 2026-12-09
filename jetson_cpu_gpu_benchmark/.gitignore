@@ -1,0 +1,11 @@
+.venv/
+.export-venv/
+__pycache__/
+models/
+engines/
+data/
+results*/
+*.pgm
+cuda_demo
+*.nsys-rep
+*.pt
